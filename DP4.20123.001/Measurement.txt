@@ -1,0 +1,1 @@
+"Taxonomic identification data for macroinvertebrate communities in rivers, lakes, and wadeable streams derived from amplicon sequence data of mitochondrial molecular markers of the CO1 gene."
